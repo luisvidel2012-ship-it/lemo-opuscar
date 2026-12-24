@@ -1,0 +1,128 @@
+[
+ {
+  "id": "v01",
+  "text": "La primera Navidad, nadie les hizo lugar.",
+  "voice": "ef_dora",
+  "speed": 0.8,
+  "lang": "es-419"
+ },
+ {
+  "id": "v02",
+  "text": "Las puertas se cerraron, una tras otra.",
+  "voice": "ef_dora",
+  "speed": 0.8,
+  "lang": "es-419"
+ },
+ {
+  "id": "v03",
+  "text": "Y entonces, en el rincón más humilde, se encendió una luz.",
+  "voice": "ef_dora",
+  "speed": 0.8,
+  "lang": "es-419"
+ },
+ {
+  "id": "v04",
+  "text": "Alguien la tomó en sus manos. Y se la dio a otro.",
+  "voice": "ef_dora",
+  "speed": 0.8,
+  "lang": "es-419"
+ },
+ {
+  "id": "v05",
+  "text": "Así viaja, desde hace siglos.",
+  "voice": "ef_dora",
+  "speed": 0.78,
+  "lang": "es-419"
+ },
+ {
+  "id": "v06",
+  "text": "A veces se hizo pan.",
+  "voice": "ef_dora",
+  "speed": 0.8,
+  "lang": "es-419"
+ },
+ {
+  "id": "v07",
+  "text": "A veces, canción.",
+  "voice": "ef_dora",
+  "speed": 0.8,
+  "lang": "es-419"
+ },
+ {
+  "id": "v08",
+  "text": "Y una noche, en plena guerra, se hizo silencio.",
+  "voice": "ef_dora",
+  "speed": 0.8,
+  "lang": "es-419"
+ },
+ {
+  "id": "v09",
+  "text": "Hoy tenemos más luces que nunca.",
+  "voice": "ef_dora",
+  "speed": 0.8,
+  "lang": "es-419"
+ },
+ {
+  "id": "v10",
+  "text": "Y tantas mesas para uno.",
+  "voice": "ef_dora",
+  "speed": 0.76,
+  "lang": "es-419"
+ },
+ {
+  "id": "v11",
+  "text": "Pero basta con que alguien abra la puerta.",
+  "voice": "ef_dora",
+  "speed": 0.8,
+  "lang": "es-419"
+ },
+ {
+  "id": "v12",
+  "text": "Eso es la Navidad: hacer lugar.",
+  "voice": "ef_dora",
+  "speed": 0.78,
+  "lang": "es-419"
+ },
+ {
+  "id": "v13",
+  "text": "Para el que vuelve de lejos.",
+  "voice": "ef_dora",
+  "speed": 0.8,
+  "lang": "es-419"
+ },
+ {
+  "id": "v14",
+  "text": "Para el que está solo.",
+  "voice": "ef_dora",
+  "speed": 0.78,
+  "lang": "es-419"
+ },
+ {
+  "id": "v15",
+  "text": "Para el que hace tiempo no llamamos.",
+  "voice": "ef_dora",
+  "speed": 0.8,
+  "lang": "es-419"
+ },
+ {
+  "id": "v16",
+  "text": "En esta mesa caben todos los siglos.",
+  "voice": "ef_dora",
+  "speed": 0.8,
+  "lang": "es-419"
+ },
+ {
+  "id": "v17",
+  "text": "Y siempre queda una silla.",
+  "voice": "ef_dora",
+  "speed": 0.78,
+  "lang": "es-419"
+ },
+ {
+  "id": "v18",
+  "text": "La tuya.",
+  "voice": "ef_dora",
+  "speed": 0.72,
+  "lang": "es-419"
+ }
+]

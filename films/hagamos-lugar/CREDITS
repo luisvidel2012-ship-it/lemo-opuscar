@@ -1,0 +1,11 @@
+HAGAMOS LUGAR — créditos y licencias
+
+Imagen: dibujada íntegramente en código (engine.js, figs.js, props.js, scenes1.js, scenes2.js). Sin material de archivo ni imágenes generadas.
+Melodía: «Stille Nacht» (Noche de paz), Franz Xaver Gruber, 1818 — dominio público. Preludio, arreglo y orquestación: originales de esta película (mix.py).
+Coro, caja de música, ambientes y efectos: síntesis propia (mix.py; core/audio/pluck.py y sfx.py de la biblioteca).
+Voz: sintética, Kokoro-82M (Apache 2.0) con kokoro-onnx (MIT), voz ef_dora; fonemas con espeak-ng (GPLv3, sólo como herramienta).
+Tipografía: Cormorant Garamond, Christian Thalmann / Catharsis Fonts — SIL Open Font License 1.1 (fonts/OFL-CormorantGaramond.txt).
+Herramientas de render y mezcla: biblioteca Lemo-Opuscar (carpeta core/).
+
+Instrumentos muestreados:
+Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
